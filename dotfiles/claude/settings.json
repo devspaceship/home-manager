@@ -48,7 +48,7 @@
       "Edit(**/.env)",
       "Edit(**/.env.*)"
     ],
-    "defaultMode": "plan"
+    "defaultMode": "auto"
   },
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true,

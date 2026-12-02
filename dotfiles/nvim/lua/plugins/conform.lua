@@ -19,7 +19,7 @@ return {
       go = { "goimports", "gofmt" },
       lua = { "stylua" },
       nix = { "nixfmt" },
-      rust = { "leptosfmt" },
+      rust = { "leptosfmt", "rustfmt" },
       python = function(bufnr)
         if require("conform").get_formatter_info("ruff_format", bufnr).available then
           return { "ruff_format" }
@@ -56,6 +56,14 @@ return {
         lsp_format = "fallback",
       },
       formatters_by_ft = formatters_by_ft,
+      formatters = {
+        -- Only run trunk in repos that have been set up with `trunk init`.
+        trunk = {
+          condition = function(_, ctx)
+            return vim.fs.find(".trunk/trunk.yaml", { path = ctx.dirname, upward = true })[1] ~= nil
+          end,
+        },
+      },
     }
   end,
 }
