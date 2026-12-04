@@ -34,6 +34,7 @@ in
       # gimp2
       git
       hex
+      imagemagick
       just
       jq
       kubectl
