@@ -22,6 +22,9 @@ $env.config.cursor_shape.vi_normal = "block"
 
 # ── Aliases ───────────────────────────────────────────────────────────────────
 
+## Docker
+alias docker = podman
+
 ## Docker Compose
 alias dc = docker compose
 alias dcu = docker compose up
