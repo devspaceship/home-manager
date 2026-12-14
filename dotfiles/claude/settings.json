@@ -67,6 +67,10 @@
       }
     }
   },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "effortLevel": "high",
   "modelSettings": {
     "claude-opus-5-5": {
