@@ -45,6 +45,7 @@ in
       nerd-fonts.fira-code
       nmap
       opentofu
+      podman-compose
       pre-commit
       quien
       ripgrep
@@ -74,6 +75,7 @@ in
       ".zshrc" = configSymlink "zsh/zshrc";
       ".config/btop/btop.conf" = configSymlink "btop/btop.conf";
       ".config/carapace/choices/opencode" = configSymlink "carapace/choices/opencode";
+      ".config/containers/containers.conf" = configSymlink "containers/containers.conf";
       ".config/git/config" = configSymlink "git/conf";
       ".config/nushell/config.nu" = configSymlink "nushell/config.nu";
       ".config/nushell/env.nu" = configSymlink "nushell/env.nu";
