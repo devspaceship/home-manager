@@ -10,9 +10,11 @@ let
     name: type:
     type == "directory" && builtins.pathExists (./dotfiles/agents/skills + "/${name}/SKILL.md")
   ) (builtins.readDir ./dotfiles/agents/skills);
-  skillLinks = lib.mapAttrs' (
-    name: _: lib.nameValuePair ".agents/skills/${name}" (configSymlink "agents/skills/${name}")
-  ) personalSkills;
+  # Claude Code only reads ~/.claude/skills, so link each skill there too.
+  skillLinks = lib.concatMapAttrs (name: _: {
+    ".agents/skills/${name}" = configSymlink "agents/skills/${name}";
+    ".claude/skills/${name}" = configSymlink "agents/skills/${name}";
+  }) personalSkills;
 in
 {
   nixpkgs.config.allowUnfree = true;
