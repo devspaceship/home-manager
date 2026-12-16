@@ -1,6 +1,6 @@
 return {
   -- AI
-  { import = "lazyvim.plugins.extras.ai.copilot-native" },
+  -- { import = "lazyvim.plugins.extras.ai.copilot-native" },
   -- DAP
   { import = "lazyvim.plugins.extras.dap.core" },
   -- Formatting
