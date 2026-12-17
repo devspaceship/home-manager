@@ -117,6 +117,7 @@ plugins=(
 
 # Add generated completions before Oh My Zsh runs compinit.
 ensure_zsh_completion just --completions zsh
+ensure_zsh_completion op
 ensure_zsh_completion opencode --completions zsh
 ensure_zsh_completion ovhcloud
 fpath+=("$HOME/.zsh/completions")
